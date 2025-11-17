@@ -11,9 +11,9 @@ export const posts = [
   },
   {
     id: 2,
-    title: "Why panthers will win the superbowl",
+    title: "Why the Panthers will win the Super Bowl",
     content:
-      "We belive in the panthers because of Bryce Young!! Go panthers!",
+      "We believe in the Panthers because of Bryce Young!! Keep pounding!",
     author: "James Setlzer",
     date: "10-24-2025",
     comments: ["Go Panthers", "Young to Tmac!"],
